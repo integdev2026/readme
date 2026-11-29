@@ -13,16 +13,19 @@ blog post to LinkedIn, Facebook and Instagram, with no human approval (owner's d
 
 ## Canva
 
-- Master template (vertical 1080x1920, 7 pages): **`MASTER_DESIGN_ID`**
+- Master template "integPRO social MASTER (do not edit)" (vertical 1080x1920, 7 pages): **`DAHcRMPVsUs`**. Official logo (Canva asset `MAHcRCn0g3Y`) at the bottom of every page, inside the Reels safe zone.
   1. Opener headline
   2–6. Five short points (max 6 words each)
   7. White ending slide: "Ticked 3 or more?" / "Comment READY or DM us" (keep exactly as is)
-- Design kept exactly as approved on 22 Nov (navy #192333 slides, white final slide, gold READY button with white text).
+- Approved 29 Nov 2026: navy slides, white final slide, gold READY button with white text. Canva's MP4 export uses its
+  default page timing (about 5 s a page), with no music.
+- Each run: `read-design` the copy (open a transaction) to get the text element locators on pages 1–6, then replace
+  only those texts. Never edit the master itself, and never move or remove the logo.
 
 ## Steps for each run
 
 1. **Pick the post.** Read `docs/social/queue.txt` (ignore `#` lines). Run number N = the number of Tuesdays and
-   Thursdays from 2026-12-01 up to and including today (Australia/Sydney). Use line ((N-1) mod count)+1.
+   Thursdays from 2026-12-01 (Tue) up to and including today (Australia/Sydney). Use line ((N-1) mod count)+1.
    If today is not a Tuesday or Thursday in Sydney, stop and do nothing.
 2. **Duplicate check.** List recent Facebook Page posts if possible (or `list_scheduled_posts`); if the
    blog URL was already posted in the last 7 days, stop and report.
