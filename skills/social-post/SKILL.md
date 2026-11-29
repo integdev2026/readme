@@ -50,11 +50,9 @@ Other details:
 3. **Fit the image** for each platform. Don't distort or stretch it: crop to the subject, or pad with a brand
    colour. Use Canva (`resize-for-social-media` skill or the Canva tools) or local image tools.
 
-   | Platform | Size |
-   |---|---|
-   | LinkedIn | 1200×1200 (square) or 1200×627 |
-   | Facebook | 1080×1080 or 1200×630 |
-   | Instagram | 1080×1350 (4:5 portrait), or 1080×1080 |
+   House standard: **1080×1350 (4:5 portrait) for all three platforms**, using the same image everywhere.
+   If the source is a wide banner, rearrange its blocks to stack vertically rather than shrinking it, so the
+   text stays readable on a phone.
 4. **Write the captions** in Australian English, in a professional, warm and plain voice. If the
    `integpro-marketing` skill is available, follow its brand voice.
 
