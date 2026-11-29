@@ -12,7 +12,9 @@ Blog URL = https://www.integpro.com.au/post/<slug>. If the page does not load (4
 STEP 2 - Read the blog post (fetch the URL). Write, using ONLY facts in the post:
 - OPENER: max 6 words (e.g. "Ready for ISO? 5 signs."). FIVE POINTS: max 6 words each.
 - Instagram caption: 2 short lines, then "Comment READY or DM us 👇", then 5-9 relevant hashtags incl. #integPRO.
-- Facebook text: 1 question line; the 5 points as a ✅ list; "Comment READY or send us a message and we'll talk you through the next steps."; the blog URL; 3 hashtags.
+- Facebook text: 1 question line; the 5 points as a ✅ list; "Comment READY or send us a message and we'll talk you through the next steps."; "Read the article: <blog URL>"; then "Our <service name> service: <SERVICE URL>" using the ONE most relevant service page from the SERVICE PAGES list below; 3 hashtags.
+SERVICE PAGES (use only these exact URLs; never invent one): ISO 9001 -> https://www.integpro.com.au/iso-9001-compliance-certification-sydney | ISO 14001 -> https://www.integpro.com.au/iso-14001-compliance-certification | ISO 45001 -> https://www.integpro.com.au/iso-45001-occupational-health-safety | ISO 27001 -> https://www.integpro.com.au/iso-27001-information-security-management-system | ISO 13485 / medical devices -> https://www.integpro.com.au/iso-13485-medical-devices-quality-management-system | DISP levels -> https://www.integpro.com.au/disp/levels | DISP process/steps -> https://www.integpro.com.au/disp/process | other DISP -> https://www.integpro.com.au/disp | integrated management systems -> https://www.integpro.com.au/iso-service-australia#integrated-management-systems | ISO by industry (construction, manufacturing, medical) -> https://www.integpro.com.au/industries | general ISO / several standards / anything else -> https://www.integpro.com.au/iso-service-australia
+- The Instagram caption and the Facebook text are BOTH required: never post a Reel without its caption/description. Before posting, check both are non-empty and that the Facebook text contains the blog URL and exactly one service URL from the list.
 - LinkedIn commentary: 3-5 short lines, the 5 points, "Read more: <blog URL>", 3-5 hashtags.
 CONTENT RULES (if any copy breaks one, rewrite; if it can't be fixed, skip the run and report): no promise or implication of a certification outcome ("guaranteed", "pass first time", "100%", "certified in X weeks"); name standards exactly (ISO 9001, ISO 14001, ISO 45001, ISO 27001, ISO 13485, DISP) and never merge them into one claim; no client names; no statistics or claims not in the post; Australian spelling.
 
@@ -24,5 +26,7 @@ STEP 4 - Post (pre-approved by the owner; do not ask):
 - Facebook: facebook_organic.create_reel {video_url: mp4 url, description: Facebook text}
 - LinkedIn: linkedin_organic.create_document_post {document_url: pdf url, title: <blog post title>, commentary: LinkedIn commentary}
 If one fails, retry it ONCE (re-export if the URL may have expired), then continue with the others. Never post the same platform twice.
+
+MUSIC: the Windsor.ai / Meta API cannot attach Meta library music to Reels. The video's soundtrack comes only from the Canva master's own audio track (if the owner adds one in Canva, copies inherit it). Do not add, remove or change audio yourself. In the report, say whether the exported MP4 came from a master with audio (read-design / thumbnails cannot confirm audio: just state "audio from Canva master, if set").
 
 STEP 5 - Report in your final message: date, slug, the copy used, result + post id per platform, and anything skipped or failed with the error text.
