@@ -18,6 +18,24 @@ else for them. Ask them only for what is missing, and do not ask them to make de
 
 Before each execute call, check the exact parameter schema with `list_actions`. Use `upload_files` when an action takes a file.
 
+### Getting the image to each platform (checked 2026-11-29)
+
+| Platform | How the image gets there | File limits |
+|---|---|---|
+| LinkedIn | `upload_image` via `upload_files` (local file, no URL needed), then `create_image_post` with `image_urn` and `commentary` | JPEG, PNG or GIF |
+| Facebook | `upload_photo` via `upload_files`, then `create_photo_post` with `photo_id` and `caption` | JPEG, PNG or GIF, **≤ 4 MB** |
+| Instagram | **No upload action.** `create_image_post` needs `image_url`, a **public https link to the file itself** | **JPEG only, ≤ 8 MB**, aspect ratio between 4:5 and 1.91:1 |
+
+To get a public link for the Instagram image, use whichever of these is available:
+- **Canva:** put the image in a Canva design, export it as JPG, and use the export download URL straight away (the link is temporary).
+- **Wix:** upload the image with `UploadImageToWixSite` (Wix Media). This only adds to the media library: never deploy or release the website.
+
+Before posting, test the link: it must open the image without a sign-in. If no public link can be made, publish to LinkedIn and Facebook, then give the sender the Instagram image and caption to post by hand in the app.
+
+Other details:
+- Save all images as JPEG, compressed to under 4 MB.
+- Set `alt_text` on Instagram, a short description of the photo.
+
 ## Steps
 
 1. **Intake.** You need the photo and one sentence of context. If the photo is missing, ask for it. If the note
