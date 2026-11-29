@@ -18,7 +18,7 @@ blog post to LinkedIn, Facebook and Instagram, with no human approval (owner's d
   2–6. Five short points (max 6 words each)
   7. White ending slide: "Ticked 3 or more?" / "Comment READY or DM us" (keep exactly as is)
 - Approved 29 Nov 2026: navy slides, white final slide, gold READY button with white text. Canva's MP4 export uses its
-  default page timing (about 5 s a page), with no music.
+  default page timing (about 5 s a page). Music: royalty-free Canva audio track added to the master by the owner (29 Nov 2026), checked in a test export; copies inherit it.
 - Each run: `read-design` the copy (open a transaction) to get the text element locators on pages 1–6, then replace
   only those texts. Never edit the master itself, and never move or remove the logo.
 
