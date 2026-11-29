@@ -58,6 +58,21 @@ Other details:
    House standard: **1080×1350 (4:5 portrait) for all three platforms**, using the same image everywhere.
    If the source is a wide banner, rearrange its blocks to stack vertically rather than shrinking it, so the
    text stays readable on a phone.
+
+   **Every image must carry the integPRO brand band:** the integPRO logo at bottom left and
+   "Call us 1300 60 50 22" at bottom right, on a white strip with a gold top line. Run the bundled script
+   on the sender's photo; it fits the image to 1080×1350 and adds the band:
+
+   ```bash
+   python3 scripts/brand.py <input> <output.jpg>              # keeps the whole image (pads with brand cream)
+   python3 scripts/brand.py <input> <output.jpg> --fit crop   # fills the frame (best for photos)
+   ```
+
+   For a wide banner, stack its blocks vertically first, then run the script with the default `pad`.
+   The logo is in `assets/logo.png`. The phone number is the Australia-wide line from the website; if it
+   ever changes, edit `PHONE` in `scripts/brand.py`. Don't cover a face or the photo's main subject with the
+   band. If it would, use `pad` instead of `crop`. Put the logo and phone number only in the band; don't add
+   them anywhere else on the image.
 4. **Write the captions** in Australian English, in a professional, warm and plain voice. If the
    `integpro-marketing` skill is available, follow its brand voice.
 
