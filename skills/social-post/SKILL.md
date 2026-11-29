@@ -26,9 +26,14 @@ Before each execute call, check the exact parameter schema with `list_actions`. 
 | Facebook | `upload_photo` via `upload_files`, then `create_photo_post` with `photo_id` and `caption` | JPEG, PNG or GIF, **≤ 4 MB** |
 | Instagram | **No upload action.** `create_image_post` needs `image_url`, a **public https link to the file itself** | **JPEG only, ≤ 8 MB**, aspect ratio between 4:5 and 1.91:1 |
 
-To get a public link for the Instagram image, use whichever of these is available:
-- **Canva:** put the image in a Canva design, export it as JPG, and use the export download URL straight away (the link is temporary).
-- **Wix:** upload the image with `UploadImageToWixSite` (Wix Media). This only adds to the media library: never deploy or release the website.
+**Simplest path, tested 2026-11-29:** commit the final 1080×1350 JPEG to the public repo
+`integdev2026/readme` under `social-posts/<yyyy-mm>-<slug>.jpg`, push it, and use
+`https://raw.githubusercontent.com/integdev2026/readme/<branch>/social-posts/<file>`
+as the `image_url` for **all three** platforms. No upload actions are needed. Check the link returns
+`200 image/jpeg` first. Only public promotional images go there, never anything confidential.
+
+Fallbacks: a Canva JPG export URL, or `UploadImageToWixSite` to the "Headless integPRO" site's media
+library (never deploy or release the website).
 
 Before posting, test the link: it must open the image without a sign-in. If no public link can be made, publish to LinkedIn and Facebook, then give the sender the Instagram image and caption to post by hand in the app.
 
