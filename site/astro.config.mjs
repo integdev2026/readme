@@ -37,6 +37,8 @@ export default defineConfig({
     // Sitemap addresses left over from the old Wix editor site.
     '/sitemap-integpro.xml': { status: 301, destination: '/sitemap-index.xml' },
     '/pages-sitemap.xml': { status: 301, destination: '/sitemap-index.xml' },
+    // Wix's auto-generated /llms.txt links here.
+    '/sitemap.xml': { status: 301, destination: '/sitemap-index.xml' },
     ...Object.fromEntries(
       Object.entries(retiredPosts).map(([from, to]) => [`/post/${from}`, { status: 301, destination: `/post/${to}` }]),
     ),
